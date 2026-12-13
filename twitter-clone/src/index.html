@@ -2,25 +2,34 @@
 <html>
 
 <head>
+    <!-- Document metadata, icon font, and page styles. -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet"
         href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@48,400,0,0" />
     <style>
+        /* Slightly compact the interface so it feels closer to a 75% browser view. */
+        body {
+            zoom: 0.8;
+        }
+
+        /* Navigation and action icons. */
         .material-symbols-outlined {
-            font-size: 2rem;
+            font-size: 1.6rem;
         }
 
         .composer-tools .material-symbols-outlined {
-            font-size: 1.5rem;
+            font-size: 1.2rem;
         }
 
+        /* Base page colors and scroll behavior. */
         body {
             background-color: black;
             margin: 0;
             overflow: hidden;
         }
 
+        /* Scrollbar styling for the central feed. */
         .second {
             scrollbar-width: thin;
             scrollbar-color: #555 #000;
@@ -50,7 +59,9 @@
 </head>
 
 <body class="text-white">
+    <!-- Three-column application layout: navigation, feed, and discovery panel. -->
     <div class="flex container mx-auto h-screen overflow-hidden">
+        <!-- Left navigation and account destinations. -->
         <div class="first w-10 md:w-[70%] ">
             <div class="logo ">
                 <svg aria-hidden="true" class="size-7.5 mb-2" viewBox="0 0 240 240">
@@ -130,6 +141,7 @@
                 </ul>
             </div>
         </div>
+        <!-- Central timeline, post composer, and feed items. -->
         <div class="second w-[2600px] h-screen min-h-0 overflow-y-auto border-r border-l border-amber-50 ">
 
             <div class="top flex m-3">
@@ -139,12 +151,14 @@
 
             <hr class="w-full border-gray-700">
 
+            <!-- Post composer identity and text input. -->
             <div class="flex items-center">
                 <img src="https://abs.twimg.com/sticky/default_profile_images/default_profile_normal.png"
                     class="rounded-full m-3">
                 <input type="text" placeholder="Whats Happenning?!" class="w-full outline-none mx-3 text-xl">
             </div>
 
+            <!-- Composer attachment, formatting, and posting controls. -->
             <div class="composer-tools flex flex-nowrap items-center justify-start space-x-3 w-full min-w-0 overflow-x-auto overflow-y-hidden *:shrink-0">
                 <span class="material-symbols-outlined">
                     image
@@ -199,6 +213,7 @@
             <div class="max-w-full py-3 text-body font-normal text-brand text-center text-blue-600">Show 333 posts</div>
             <hr class="w-full border-gray-700">
 
+            <!-- Timeline posts and their engagement controls. -->
             <div class="posts">
                 <div class="post border-t border-b border-gray-600">
                     <div class="flex">
@@ -325,6 +340,7 @@
                 </div>
             </div>
         </div>
+        <!-- Right-side search, subscription, and trending cards. -->
         <div class="third w-full flex-col items-center p-4 hidden md:block">
             <div class="search  bg-[#141414]  h-6 rounded-full p-4 flex items-center gap-2 w-[85%]">
                 <span class=" material-symbols-outlined" style="font-size: var(--text-xl);">search</span>
