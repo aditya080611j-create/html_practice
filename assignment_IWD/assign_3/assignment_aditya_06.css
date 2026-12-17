@@ -5,14 +5,15 @@
 body {
     margin: 0;
     font-family: Verdana, sans-serif;
-    color: rgb(16, 29, 56);
-    background-color: rgb(248, 250, 252);
+    color: rgb(30, 64, 115);
+    background-color: rgb(248, 251, 255);
 }
 
 a {
     text-decoration: none;
 }
 
+/* Header */
 .topbar {
     display: flex;
     justify-content: space-between;
@@ -20,8 +21,9 @@ a {
     flex-wrap: wrap;
     gap: 15px;
     padding: 12px 7%;
-    background-color: rgb(255, 255, 255);
-    color: rgb(24, 85, 170);
+    background-color: white;
+    color: rgb(30, 64, 115);
+    border-bottom: 1px solid rgb(190, 210, 238);
     font-size: 25px;
     font-weight: bold;
     position: relative;
@@ -39,24 +41,23 @@ a {
 }
 
 .nav_box a {
-    color: rgb(30, 30, 30);
+    color: rgb(30, 64, 115);
     font-size: 14px;
 }
 
 .nav_box a:hover {
-    color: rgb(24, 85, 170);
+    color: rgb(125, 179, 255);
 }
 
 .start-btn {
     background-color: rgb(35, 105, 190);
-    color: rgb(255, 255, 255);
+    color: white;
     padding: 10px 20px;
     border-radius: 20px;
     font-size: 13px;
     white-space: nowrap;
 }
 
-/* hidden checkbox and hamburger button for phone screens */
 #menu_chk {
     display: none;
 }
@@ -64,12 +65,13 @@ a {
 .ham_btn {
     display: none;
     font-size: 22px;
-    color: rgb(24, 85, 170);
+    color: rgb(35, 105, 190);
     cursor: pointer;
 }
 
+/* Main banner */
 .banner_sec {
-    background-color: rgb(235, 242, 250);
+    background-color: rgb(238, 246, 255);
     padding: 30px 7%;
 }
 
@@ -85,7 +87,7 @@ a {
 .banner_sec h4 {
     display: inline-block;
     background-color: rgb(35, 105, 190);
-    color: rgb(255, 255, 255);
+    color: white;
     padding: 5px 12px;
     border-radius: 20px;
     margin: 0 0 10px;
@@ -93,23 +95,50 @@ a {
 }
 
 .banner_sec h1 {
+    color: rgb(20, 60, 110);
     font-size: 40px;
     line-height: 1.1;
     margin: 5px 0 12px;
 }
 
 .banner_sec p {
-    color: rgb(64, 81, 110);
+    color: rgb(82, 105, 140);
     font-size: 15px;
     line-height: 1.5;
     margin-bottom: 18px;
 }
 
-.hero-img {
+.box {
     width: 100%;
     height: 250px;
-    object-fit: cover;
-    border-radius: 5px;
+    display: flex;
+    gap: 16px;
+    align-items: stretch;
+    padding: 16px;
+    background-color: rgb(248, 251, 255);
+    border: 1px solid rgb(190, 210, 238);
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(35, 105, 190, 0.12);
+    overflow: hidden;
+}
+
+.box1,
+.box2 {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid rgb(190, 210, 238);
+    border-radius: 8px;
+    background-color: white;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.box1:hover,
+.box2:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 14px rgba(35, 105, 190, 0.16);
 }
 
 .btn-group {
@@ -122,7 +151,7 @@ a {
 .about-box a {
     display: inline-block;
     background-color: rgb(35, 105, 190);
-    color: rgb(255, 255, 255);
+    color: white;
     padding: 11px 20px;
     border: 1px solid rgb(35, 105, 190);
     border-radius: 5px;
@@ -135,29 +164,32 @@ a {
 }
 
 .btn-group .sec-btn {
-    background-color: rgb(255, 255, 255);
-    color: rgb(24, 85, 170);
+    background-color: white;
+    color: rgb(35, 105, 190);
 }
 
 .btn-group .sec-btn:hover {
-    background-color: rgb(224, 237, 255);
+    background-color: rgb(220, 234, 255);
 }
 
+/* Features */
 .features {
     padding: 30px 7%;
     text-align: center;
-    background-color: rgb(245, 249, 253);
+    background-color: white;
 }
 
 .features h2,
-.res-sec h2 {
+.res-sec h2,
+.about-box h2 {
     font-size: 25px;
-    margin: 0 0 5px;
+    margin: 0 0 7px;
+    color: rgb(20, 60, 110);
 }
 
-.features>p,
-.res-sec>p {
-    color: rgb(70, 88, 117);
+.features > p,
+.res-sec > p {
+    color: rgb(82, 105, 140);
     font-size: 14px;
     margin: 0;
 }
@@ -170,16 +202,16 @@ a {
     max-width: 1200px;
 }
 
-.feat-grid>div {
+.feat-grid > div {
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
     gap: 8px;
     padding: 18px 12px;
-    background-color: rgb(255, 255, 255);
+    background-color: rgb(248, 251, 255);
+    border: 1px solid rgb(190, 210, 238);
     border-radius: 8px;
-    border: 1px solid rgb(225, 232, 240);
     text-align: center;
     min-width: 0;
 }
@@ -196,40 +228,42 @@ a {
     background-color: rgb(220, 234, 255);
 }
 
-.feat-grid>div:first-child i {
+.feat-grid > div:first-child i {
     color: rgb(223, 38, 56);
     background-color: rgb(255, 224, 227);
 }
 
-.feat-grid>div:nth-child(2) i {
+.feat-grid > div:nth-child(2) i {
     color: rgb(7, 139, 102);
     background-color: rgb(217, 246, 233);
 }
 
-.feat-grid>div:nth-child(4) i {
+.feat-grid > div:nth-child(4) i {
     color: rgb(230, 106, 9);
     background-color: rgb(255, 234, 213);
 }
 
 .feat-grid h3 {
+    color: rgb(30, 64, 115);
     font-size: 15px;
     margin: 0 0 5px;
 }
 
 .feat-grid p {
-    color: rgb(70, 88, 117);
+    color: rgb(82, 105, 140);
     font-size: 13px;
-    margin: 0;
     line-height: 1.4;
+    margin: 0;
 }
 
+/* About section */
 .about-box {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
     align-items: center;
     gap: 35px;
     padding: 30px 7%;
-    background-color: rgb(255, 255, 255);
+    background-color: rgb(238, 246, 255);
 }
 
 .about_pic {
@@ -239,41 +273,38 @@ a {
     border-radius: 7px;
 }
 
-.about-box h2 {
-    font-size: 25px;
-    margin: 0 0 7px;
-}
-
 .about-box p {
-    color: rgb(70, 88, 117);
+    color: rgb(82, 105, 140);
     font-size: 14px;
     line-height: 1.5;
     margin: 0 0 15px;
 }
 
+/* Resources */
 .res-sec {
     padding: 30px 7%;
     text-align: center;
-    background-color: rgb(243, 248, 253);
+    background-color: rgb(248, 251, 255);
 }
 
 .cards_list {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
     gap: 15px;
-    margin: 20px auto 0;
+    margin: 20px;
     max-width: 1250px;
     text-align: left;
+
 }
 
-.cards_list>div {
+.cards_list > div {
     display: flex;
     align-items: center;
     gap: 12px;
     padding: 10px;
-    background-color: rgb(255, 255, 255);
+    background-color: white;
+    border: 1px solid rgb(190, 210, 238);
     border-radius: 8px;
-    border: 1px solid rgb(225, 232, 240);
     min-width: 0;
 }
 
@@ -291,35 +322,36 @@ a {
 
 .cards_list header {
     display: inline-block;
-    color: rgb(255, 255, 255);
+    color: white;
     background-color: rgb(8, 120, 249);
     padding: 4px 9px;
     border-radius: 5px;
     font-size: 11px;
 }
 
-.cards_list>div:nth-child(2) header {
+.cards_list > div:nth-child(2) header {
     background-color: rgb(145, 76, 244);
 }
 
-.cards_list>div:nth-child(3) header {
+.cards_list > div:nth-child(3) header {
     background-color: rgb(10, 159, 131);
 }
 
 .cards_list h4 {
+    color: rgb(30, 64, 115);
     font-size: 14px;
     margin: 8px 0 5px;
 }
 
 .cards_list p {
+    color: rgb(82, 105, 140);
     font-size: 12px;
-    color: rgb(70, 88, 117);
     line-height: 1.4;
     margin: 0 0 7px;
 }
 
 .cards_list a {
-    color: rgb(24, 85, 170);
+    color: rgb(35, 105, 190);
     font-size: 12px;
 }
 
@@ -327,13 +359,14 @@ a {
     text-decoration: underline;
 }
 
+/* Footer */
 .ftr {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
     gap: 25px;
     padding: 25px 7%;
-    background-color: rgb(9, 30, 52);
-    color: rgb(255, 255, 255);
+    background-color: rgb(20, 78, 150);
+    color: white;
 }
 
 .ftr h3 {
@@ -342,19 +375,19 @@ a {
 }
 
 .ftr p {
-    color: rgb(220, 229, 239);
+    color: rgb(238, 246, 255);
     font-size: 13px;
     line-height: 1.5;
     margin: 5px 0;
 }
 
 .ftr-brand {
-    font-size: 23px !important;
+    font-size: 23px;
     font-weight: bold;
 }
 
 .ftr-brand span {
-    color: rgb(57, 145, 255);
+    color: rgb(190, 215, 255);
 }
 
 .ftr_menu {
@@ -364,12 +397,12 @@ a {
 }
 
 .ftr_menu a {
-    color: rgb(224, 232, 240);
+    color: rgb(238, 246, 255);
     font-size: 13px;
 }
 
 .ftr_menu a:hover {
-    color: rgb(101, 170, 255);
+    color: white;
 }
 
 .sub-form {
@@ -383,14 +416,20 @@ a {
     flex: 1 1 120px;
     min-width: 0;
     padding: 10px;
-    border: 1px solid rgb(204, 204, 204);
+    background-color: white;
+    color: rgb(30, 64, 115);
+    border: 1px solid rgb(190, 210, 238);
     border-radius: 5px;
+}
+
+.sub-form input::placeholder {
+    color: rgb(125, 145, 175);
 }
 
 .sub-form button {
     padding: 10px 13px;
     background-color: rgb(35, 105, 190);
-    color: rgb(255, 255, 255);
+    color: white;
     border: none;
     border-radius: 5px;
     cursor: pointer;
@@ -403,9 +442,9 @@ a {
     flex-wrap: wrap;
     gap: 15px;
     padding: 14px 7%;
-    color: rgb(255, 255, 255);
-    background-color: rgb(9, 30, 52);
-    border-top: 1px solid rgb(52, 70, 90);
+    color: white;
+    background-color: rgb(20, 78, 150);
+    border-top: 1px solid rgb(190, 215, 255);
 }
 
 .sub_bar p {
@@ -420,11 +459,11 @@ a {
 }
 
 .soc-icons a {
-    color: rgb(255, 255, 255);
+    color: white;
     font-size: 16px;
 }
 
-/* phone screens like iPhone 16 (393px wide) - tablets and PC stay normal */
+/* Mobile screen */
 @media (max-width: 480px) {
     .ham_btn {
         display: block;
@@ -441,9 +480,9 @@ a {
         left: 0;
         width: 230px;
         height: 100vh;
-        background-color: rgb(255, 255, 255);
         padding: 25px 20px;
-        box-shadow: 2px 0 10px rgba(0, 0, 0, 0.15);
+        background-color: white;
+        box-shadow: 2px 0 10px rgba(35, 105, 190, 0.15);
         z-index: 999;
         flex: none;
     }
@@ -456,6 +495,7 @@ a {
     }
 
     .nav_box a {
+        color: rgb(30, 64, 115);
         font-size: 16px;
     }
 
@@ -463,80 +503,3 @@ a {
         display: block;
     }
 }
-
-    /* Site-wide dark mode */
-    body {
-        color: rgb(231, 237, 247);
-        background-color: rgb(15, 23, 42);
-    }
-
-    .topbar,
-    .about-box,
-    .feat-grid > div,
-    .cards_list > div {
-        background-color: rgb(30, 41, 59);
-    }
-
-    .topbar,
-    .nav_box a,
-    .banner_sec h1,
-    .features h2,
-    .res-sec h2,
-    .about-box h2,
-    .feat-grid h3,
-    .cards_list h4 {
-        color: rgb(231, 237, 247);
-    }
-
-    .banner_sec,
-    .res-sec {
-        background-color: rgb(24, 36, 57);
-    }
-
-    .features {
-        background-color: rgb(20, 31, 49);
-    }
-
-    .banner_sec p,
-    .features > p,
-    .res-sec > p,
-    .feat-grid p,
-    .about-box p,
-    .cards_list p {
-        color: rgb(183, 195, 214);
-    }
-
-    .feat-grid > div,
-    .cards_list > div {
-        border-color: rgb(59, 74, 97);
-    }
-
-    .nav_box a:hover,
-    .cards_list a {
-        color: rgb(125, 179, 255);
-    }
-
-    .btn-group .sec-btn {
-        background-color: rgb(30, 41, 59);
-        color: rgb(160, 197, 255);
-    }
-
-    .btn-group .sec-btn:hover {
-        background-color: rgb(43, 59, 83);
-    }
-
-    .sub-form input {
-        background-color: rgb(30, 41, 59);
-        color: rgb(231, 237, 247);
-        border-color: rgb(75, 91, 115);
-    }
-
-    .sub-form input::placeholder {
-        color: rgb(183, 195, 214);
-    }
-
-    @media (max-width: 480px) {
-        .nav_box {
-            background-color: rgb(30, 41, 59);
-        }
-    }

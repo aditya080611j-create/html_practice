@@ -9,7 +9,7 @@ let heading4=document.getElementById("Resources");
 heading4.insertAdjacentHTML('afterbegin','<h2>Latest Resources</h2>')
 }
 function navbar(){
-    const navbar=document.getElementById("topbar");
+    let navbar=document.getElementById("topbar");
     navbar.innerHTML=`<header><i class="fa-solid fa-book-open"></i> LearnHub</header>
     
     <input type="checkbox" id="menu_chk">
@@ -27,5 +27,60 @@ function navbar(){
 
 <a href="#Resources" class="start-btn">Get Started</a>
 `}
+
+function card_dictonary(){
+    let cards=document.getElementById("Courses");
+    const resources={
+        topic:[ "Web Development", "Artificial Intelligence" , "Data Science"],
+        title:["Introduction to HTML and CSS", "Basics of Machine Learning", "Data Analysis with Python"],
+        desc:["Learn the basics of HTML and CSS to create beautiful and responsive websites","Understand the core concepts of machine learning with practical examples.","Learn how to analyse and visualize data using Python and popular libraries."],
+        images:["https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSadPj   byOlzd7DVRT7nkPRT1PQ8_7xMexIrBVYtUZHMiQ&s=10","https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkOLlPMFEALJXil7IOWC0usMhawefHpH7pBGwL2oBiUg&s=10","https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDPwRyZa73_XAmihD0jSktehDGGxszI0kLF5ZuLresWw&s=10"]
+    };
+
+
+    for (let i = 0; i < 3; i++) {
+                cards.innerHTML+=`
+     <div>
+<img src="${resources.images[i]}">
+
+<section>
+<header>${resources.topic[i]}</header>
+<h4>${resources.title[i]}</h4>
+<p>${resources.desc[i]}</p>
+</section>
+</div>
+    `
+    }
+       
+}
+
+function visitcount(){
+    let storedVisits = localStorage.getItem("visitorCount");
+    let visits;
+
+    if (storedVisits === null) {
+        visits = 1;
+    } else {
+        visits = Number(storedVisits) + 1;
+    }
+
+    let traffic;
+    if (visits<50) {
+        traffic="low traffic"
+    }
+    else if(visits<150){
+        traffic="mid traffic"
+    }
+    else{
+        traffic="high"
+    }
+    localStorage.setItem("visitorCount", visits);
+    let visit= document.querySelector(".box1")
+    visit.innerHTML=visits;    
+    let traffics= document.querySelector(".box2")
+    traffics.innerHTML=traffic;    
+}
+visitcount();
 navbar();
 heading();
+card_dictonary();
