@@ -125,6 +125,7 @@ a {
 .box1,
 .box2 {
     display: flex;
+    flex-direction: column;
     width: 100%;
     height: 100%;
     justify-content: center;
@@ -357,6 +358,18 @@ a {
 
 .cards_list a:hover {
     text-decoration: underline;
+}
+/* more courses */
+#json-updates{
+    display: flex;
+    justify-content: center ;
+    align-items: center;
+    flex-direction: column;
+}
+#json-updates p{
+  color: rgb(82, 105, 140);
+    font-size: 12px;        
+    margin: 0 0 7px;
 }
 
 /* Footer */

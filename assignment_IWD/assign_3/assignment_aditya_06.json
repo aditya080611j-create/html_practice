@@ -1,0 +1,19 @@
+{
+  "moreCourses": [
+    {
+      "topic": "Programming",
+      "title": "C Fundamentals for Embedded Systems",
+      "desc": "Learn pointers, memory layout, and bitwise operations for low-level hardware programming."
+    },
+    {
+      "topic": "Algorithms",
+      "title": "Data Structures & Problem Solving",
+      "desc": "Practice arrays, recursion, trees, and graphs with step-by-step complexity analysis."
+    },
+    {
+      "topic": "Web Engineering",
+      "title": "Modern JavaScript & Async APIs",
+      "desc": "Work with DOM manipulation, promises, local storage, and JSON-backed requests."
+    }
+  ]
+}
